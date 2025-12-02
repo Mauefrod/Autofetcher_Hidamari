@@ -6,7 +6,7 @@ import time
 
 def hidamari_running():
     try:
-        subprocess.check_output(["pgrep", "-x", "hidamari"])
+        subprocess.check_output(["pgrep", "-f", "hidamari"])
         return True
     except subprocess.CalledProcessError:
         return False
