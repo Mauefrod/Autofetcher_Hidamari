@@ -12,8 +12,8 @@ def hidamari_running():
         return False
 
 def sync_wallpapers():
-    steam_workshop_dir = "/home/mauefrod/snap/steam/common/.local/share/Steam/steamapps/workshop/content/431960"
-    hidamari_wallpapers_dir = "/home/mauefrod/Videos/Hidamari"
+    steam_workshop_dir = "/home/<USER>/snap/steam/common/.local/share/Steam/steamapps/workshop/content/431960"
+    hidamari_wallpapers_dir = "/home/<USER>/Videos/Hidamari"
     os.makedirs(hidamari_wallpapers_dir, exist_ok=True)
     valid_extensions = {".mp4"}
     
